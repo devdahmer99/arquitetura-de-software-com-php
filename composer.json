@@ -6,7 +6,7 @@
   },
   "require": {
     "ext-pdo": "*",
-    "phpunit/phpunit": "^9.5",
+    "phpunit/phpunit": "^12.5",
     "ext-http": "*"
   }
 }
